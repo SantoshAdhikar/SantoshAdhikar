@@ -28,7 +28,7 @@ GoldenBrows is fully functional in local development and prepared for deployment
 
 # 📊 GitHub Stats:
 
-![](https://github-readme-stats.shion.dev/api?username=SantoshAdhikar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&hide_rank=true)<br/>
+
 
 ![](https://streak-stats.demolab.com/?user=SantoshAdhikar&theme=dark&hide_border=false)<br/>
 
