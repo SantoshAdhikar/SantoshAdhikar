@@ -26,3 +26,15 @@ I’m a backend-focused Software Engineer and Computer Science graduate from Cal
 ## GoldenBrows Project Status
 GoldenBrows is fully functional in local development and prepared for deployment. Public hosting is not currently active, but recruiters can review the complete source code and project documentation in the repository.
 
+# 📊 GitHub Stats:
+
+
+
+
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=SantoshAdhikar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+---
+![Profile Views](https://komarev.com/ghpvc/?username=SantoshAdhikar&label=Profile%20views&color=0e75b6&style=flat)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
